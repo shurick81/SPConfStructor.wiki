@@ -6,6 +6,9 @@ To find out your currently installed version run following PowerShell command:
 `Get-Module -List AzureRM*`
 
 SPConfiStructurer is compatible with AzureRm.Compute version 3.3.1.
+
+![image](https://user-images.githubusercontent.com/11289124/30335910-37d11d58-97ec-11e7-9f66-39bd1f32c36a.png)
+
 ## Updating AzureRm module version
 Run following commands:
 
