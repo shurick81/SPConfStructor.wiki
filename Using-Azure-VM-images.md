@@ -1,1 +1,1 @@
-<to describe: overal process, configuring parameters for using images >
+<to describe: overall process, configuring parameters for using images >
