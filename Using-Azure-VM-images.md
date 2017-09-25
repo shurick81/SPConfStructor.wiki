@@ -1,0 +1,1 @@
+<to describe: overal process, configuring parameters for using images >
