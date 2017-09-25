@@ -1,0 +1,1 @@
+<to be described: language pack is additional language. mandatory parameters at the moment. ignored when installing with images>
