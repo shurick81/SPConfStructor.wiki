@@ -1,1 +1,0 @@
-<to describe: overall process, configuring parameters for using images >
