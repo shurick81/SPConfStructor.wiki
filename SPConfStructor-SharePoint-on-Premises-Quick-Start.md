@@ -7,6 +7,6 @@ The shortest way to get familiar with SPConfStructor:
 4. Authenticate.
 5. Wait until the script finishes and connects you to the new machines via RDP.
 
-The process should look like this and take about 4 hours:
+The process should look like this and takes about 4 hours:
 
 ![image](https://user-images.githubusercontent.com/11289124/30885378-b460cb22-a31b-11e7-8814-eb55ba3e7c2b.png)
