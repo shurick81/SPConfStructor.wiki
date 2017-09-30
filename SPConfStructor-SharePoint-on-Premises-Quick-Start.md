@@ -4,25 +4,6 @@
 2. Run the script:
 
 ```
-Install-Module -Name AzureRm.Resources -RequiredVersion 4.3.1
-Install-Module -Name AzureRm.Network -RequiredVersion 4.3.1
-Install-Module -Name AzureRM.Storage -RequiredVersion 3.3.1
-Install-Module -Name AzureRM.Compute -RequiredVersion 3.3.1
-
-Install-Module -Name xRemoteDesktopAdmin
-Install-Module -Name xPSDesiredStateConfiguration
-Install-Module -Name xActiveDirectory
-Install-Module -Name xSystemSecurity
-Install-Module -Name xDSCDomainJoin
-Install-Module -Name xNetworking
-Install-Module -Name xStorage
-Install-Module -Name cAzureStorage
-Install-Module -Name xSQLServer
-Install-Module -Name xPendingReboot
-Install-Module -Name xWindowsUpdate
-Install-Module -Name SharePointDSC
-Install-Module -Name xWebAdministration
-
 Md infrastructure
 Cd infrastructure
 
@@ -34,7 +15,7 @@ Invoke-RestMethod -Uri $repositoryZipUrl -OutFile $zipFile
 [System.IO.Compression.ZipFile]::ExtractToDirectory( $zipFile, "$currentPath" )
 
 Cd SPConfStructor-master\SharePointOnPrem
-
+.\installDSCResourcesCompile.ps1
 .\azureDeploy.ps1
 ```
 
