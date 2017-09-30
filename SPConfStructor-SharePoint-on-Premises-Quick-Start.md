@@ -25,6 +25,7 @@ Cd SPConfStructor-master\SharePointOnPrem
 ```
 
 Depending on your current settings you may need to run this command before azureDeploy:
+
 `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`
 
 3. Authenticate in Azure:
