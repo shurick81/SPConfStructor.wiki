@@ -1,4 +1,4 @@
-# The shortest way to get familiar with SPConfStructor
+# The shortest way to make SPConfStructor useful for your projects
 
 1. Open your project folder in PowerShell console.
 2. Run the script:
