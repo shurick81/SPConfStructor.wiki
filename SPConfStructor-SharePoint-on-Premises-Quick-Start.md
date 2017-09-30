@@ -15,7 +15,7 @@ Invoke-RestMethod -Uri $repositoryZipUrl -OutFile $zipFile
 [System.IO.Compression.ZipFile]::ExtractToDirectory( $zipFile, "$currentPath" )
 
 Cd SPConfStructor-master\SharePointOnPrem
-.\installDSCResourcesAdmin.ps1
+.\installAdminModules.ps1
 .\azureDeploy.ps1
 ```
 
