@@ -5,6 +5,7 @@
 
 ```
 Install-Module -Name AzureRM.Compute -RequiredVersion 3.3.1
+Install-Module -Name AzureRm.Resources -RequiredVersion 4.3.1
 
 Md infrastructure
 Cd infrastructure
