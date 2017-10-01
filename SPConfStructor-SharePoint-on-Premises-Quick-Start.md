@@ -31,3 +31,6 @@ Depending on your current settings you may need to run this command before azure
 The process should look like this and takes about 4 hours:
 
 ![image](https://user-images.githubusercontent.com/11289124/30885378-b460cb22-a31b-11e7-8814-eb55ba3e7c2b.png)
+
+Demo:
+[![SPConfStructor Demo Video](https://user-images.githubusercontent.com/11289124/31056455-87ad4cbe-a6da-11e7-8e81-8c87703b0a78.png)](https://www.youtube.com/watch?v=QX7Nw5kD7T8)
