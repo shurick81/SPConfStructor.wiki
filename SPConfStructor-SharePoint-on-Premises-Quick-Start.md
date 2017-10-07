@@ -12,7 +12,7 @@ $zipFile = "$($env:TEMP)\spconfstructor.zip"
 $currentPath = (Get-Item -Path ".\" -Verbose).FullName
 Invoke-RestMethod -Uri $repositoryZipUrl -OutFile $zipFile
 [System.Reflection.Assembly]::LoadWithPartialName( 'System.IO.Compression.FileSystem' ) | Out-Null
-[System.IO.Compression.ZipFile]::ExtractToDirectory( $zipFile, "$currentPath" )
+[System.IO.Compression.ZipFile]::ExtractToDirectory( $zipFile, $currentPath )
 
 Cd SPConfStructor-master\SharePointOnPrem
 .\installAdminModules.ps1
