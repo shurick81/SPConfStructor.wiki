@@ -34,3 +34,10 @@ The process should look like this and takes about 4 hours:
 
 # Demo Video
 [![SPConfStructor Demo Video](https://user-images.githubusercontent.com/11289124/31056455-87ad4cbe-a6da-11e7-8e81-8c87703b0a78.png)](https://www.youtube.com/watch?v=QX7Nw5kD7T8)
+
+# Known Issues
+1. You can receive following error:
+
+`New-AzureRmStorageAccount : A task was canceled.`
+
+In this case refer to [Reinstalling Azure Modules](Prepare).
