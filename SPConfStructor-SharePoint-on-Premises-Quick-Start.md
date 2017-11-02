@@ -40,4 +40,4 @@ The process should look like this and takes about 4 hours:
 
 `New-AzureRmStorageAccount : A task was canceled.`
 
-In this case refer to [Reinstalling Azure Modules](Prepare).
+In this case refer to [Reinstalling Azure Modules](Preparing-an-Admin-Machine#updating-azurerm-module-version).
