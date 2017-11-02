@@ -13,8 +13,8 @@ SPConfiStructurer is compatible with AzureRm.Compute version 3.3.1.
 Run following commands:
 
 ```
-get-module "azurerm*" -list | Uninstall-Module
-Install-Module -Name AzureRM
+Get-Module "azurerm*" -List | Uninstall-Module
+Install-Module -Name AzureRM -Force
 ```
 
 This might take more than ten minutes.
