@@ -18,3 +18,16 @@ Install-Module -Name AzureRM -Force
 ```
 
 This might take more than ten minutes.
+
+You may receive following error:
+```
+PS C:\WINDOWS\system32> Get-Module "azurerm*" -List | Uninstall-Module
+WARNING: The version '3.3.1' of module 'AzureRM.Compute' is currently in use. Retry the operation after closing the applications.
+PackageManagement\Uninstall-Package : Module 'AzureRM.Compute' is in currently in use or you don't have the required permissions.
+At C:\Program Files\WindowsPowerShell\Modules\PowerShellGet\1.0.0.1\PSModule.psm1:2194 char:21
++ ...        $null = PackageManagement\Uninstall-Package @PSBoundParameters
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (Microsoft.Power...ninstallPackage:UninstallPackage) [Uninstall-Package], Exception
+    + FullyQualifiedErrorId : ModuleIsInUse,Uninstall-Package,Microsoft.PowerShell.PackageManagement.Cmdlets.UninstallPackage
+```
+In this case please close PS consoles and Visual Studio instances that might use PowerShell console and then try to run the command again.
