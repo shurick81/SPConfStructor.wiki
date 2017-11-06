@@ -41,6 +41,25 @@ Install-Module -Name AzureRm.Network -Force
 Install-Module -Name AzureRM.Storage -Force
 Install-Module -Name AzureRM.Compute -Force
 ```
+# DSC modules
+In order to compile DSC configurations, install following modules on your admin machine:
+```
+Install-Module -Name xRemoteDesktopAdmin -Force
+Install-Module -Name xPSDesiredStateConfiguration -Force
+Install-Module -Name xActiveDirectory -Force
+Install-Module -Name xSystemSecurity -Force
+Install-Module -Name xDSCDomainJoin -Force
+Install-Module -Name xNetworking -Force
+Install-Module -Name xStorage -Force
+Install-Module -Name cAzureStorage -Force
+Install-Module -Name xSQLServer -Force
+Install-Module -Name xPendingReboot -Force
+Install-Module -Name xWindowsUpdate -Force
+Install-Module -Name xCredSSP -Force
+Install-Module -Name SharePointDSC -Force
+Install-Module -Name xWebAdministration -Force
+Install-Module -Name cChoco -Force
+```
 # Chocolatey
 Install chocolatey:
 ```
