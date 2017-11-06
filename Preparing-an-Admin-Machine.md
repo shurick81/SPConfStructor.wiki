@@ -32,3 +32,24 @@ At C:\Program Files\WindowsPowerShell\Modules\PowerShellGet\1.0.0.1\PSModule.psm
     + FullyQualifiedErrorId : ModuleIsInUse,Uninstall-Package,Microsoft.PowerShell.PackageManagement.Cmdlets.UninstallPackage
 ```
 In this case please close PS consoles and Visual Studio instances that might use PowerShell console and then try to run the command again.
+# Chocolatey
+Install chocolatey:
+```
+Set-ExecutionPolicy Bypass -Force;
+iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+```
+
+# Visual Studio Code
+Install it: `choco install -y visualstudiocode`
+
+# Git
+Install it: `choco install -y git`
+
+# Entire script
+```
+Install-Module -Name AzureRM -Force
+Set-ExecutionPolicy Bypass -Force;
+iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+choco install -y visualstudiocode
+choco install -y git
+```
