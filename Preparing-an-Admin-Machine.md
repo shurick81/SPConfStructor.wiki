@@ -5,7 +5,7 @@ To find out your currently installed version run following PowerShell command:
 
 `Get-Module -List AzureRM*`
 
-SPConfiStructurer is tested with AzureRm.Compute version 3.4.1.
+SPConfStructor is tested with AzureRm.Compute version 3.4.1.
 
 ![image](https://user-images.githubusercontent.com/11289124/30335910-37d11d58-97ec-11e7-9f66-39bd1f32c36a.png)
 
@@ -32,6 +32,15 @@ At C:\Program Files\WindowsPowerShell\Modules\PowerShellGet\1.0.0.1\PSModule.psm
     + FullyQualifiedErrorId : ModuleIsInUse,Uninstall-Package,Microsoft.PowerShell.PackageManagement.Cmdlets.UninstallPackage
 ```
 In this case please close PS consoles and Visual Studio instances that might use PowerShell console and then try to run the command again.
+## Installing only necessary modules
+If no Azure modules installed, feel free to install only minimally necessary:
+```
+Install-PackageProvider -Name NuGet -MinimumVersion 2.8.5.201 -Force
+Install-Module -Name AzureRm.Resources -Force
+Install-Module -Name AzureRm.Network -Force
+Install-Module -Name AzureRM.Storage -Force
+Install-Module -Name AzureRM.Compute -Force
+```
 # Chocolatey
 Install chocolatey:
 ```
@@ -48,10 +57,10 @@ Install it: `choco install -y git`
 # Entire script
 ```
 Install-PackageProvider -Name NuGet -MinimumVersion 2.8.5.201 -Force
-Install-Module -Name AzureRm.Resources -RequiredVersion 4.3.1 -Force
-Install-Module -Name AzureRm.Network -RequiredVersion 4.3.1 -Force
-Install-Module -Name AzureRM.Storage -RequiredVersion 3.3.1 -Force
-Install-Module -Name AzureRM.Compute -RequiredVersion 3.3.1 -Force
+Install-Module -Name AzureRm.Resources -Force
+Install-Module -Name AzureRm.Network -Force
+Install-Module -Name AzureRM.Storage -Force
+Install-Module -Name AzureRM.Compute -Force
 Install-Module -Name xRemoteDesktopAdmin -Force
 Install-Module -Name xPSDesiredStateConfiguration -Force
 Install-Module -Name xActiveDirectory -Force
